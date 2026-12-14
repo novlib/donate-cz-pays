@@ -1,0 +1,51 @@
+# Czech translation of Donate CZ – Pays.
+msgid ""
+msgstr ""
+"Project-Id-Version: donate-cz-pays\n"
+"Language: cs_CZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "API password (live)"
+msgstr "Heslo pro API (ostré)"
+
+msgid "API password (test)"
+msgstr "Heslo pro API (test)"
+
+msgid "Background confirmation address"
+msgstr "Adresa pro potvrzení na pozadí"
+
+msgid "Donate CZ – Pays needs the Donate CZ plugin, version 1.0.8 or newer. Install or update Donate CZ, otherwise the gateway does not work."
+msgstr ""
+
+msgid "Failed payment address"
+msgstr "Adresa pro chybnou platbu"
+
+msgid "In the Pays administration under Settings, Communication addresses, API password."
+msgstr "V administraci Pays v Nastavení, Komunikační adresy, Heslo pro API."
+
+msgid "Merchant ID (live)"
+msgstr "ID obchodníka (ostré)"
+
+msgid "Merchant ID (test)"
+msgstr "ID obchodníka (test)"
+
+msgid "Pays has no refund interface. Refund the payment in the Pays administration."
+msgstr "Pays nemá rozhraní pro vrácení plateb. Platbu vraťte v administraci Pays."
+
+msgid "Pays has no separate test environment: use your shop with the test payment method that Pays enables after registration."
+msgstr "Pays nemá samostatné testovací prostředí: použijte svůj obchod s testovací platební metodou, kterou Pays zpřístupní po registraci."
+
+msgid "Shop ID (live)"
+msgstr "ID obchodu (ostré)"
+
+msgid "Shop ID (test)"
+msgstr "ID obchodu (test)"
+
+msgid "Successful payment address"
+msgstr "Adresa pro úspěšnou platbu"
+
+msgid "Donate CZ – Pays needs the Donate CZ plugin, version 1.0.8 or newer. Install or update Donate CZ, otherwise the gateway does not work."
+msgstr "Donate CZ – Pays potřebuje plugin Donate CZ ve verzi 1.0.8 nebo novější. Nainstalujte nebo aktualizujte Donate CZ, jinak brána nefunguje."
